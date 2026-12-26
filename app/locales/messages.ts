@@ -144,6 +144,10 @@ export interface LocaleMessages {
     filterProtocol: string
     filterRuntime: string
     filterWeb: string
+    filterCommunity: string
+    filterTools: string
+    orgAll: string
+    projectCount: string
     emptyTitle: string
     emptyDescription: string
     clearFilter: string
@@ -548,6 +552,10 @@ export const MESSAGES: Record<SiteLocale, LocaleMessages> = {
       filterProtocol: '協定與後端',
       filterRuntime: '虛擬化與核心',
       filterWeb: '網頁實驗',
+      filterCommunity: '開源組織',
+      filterTools: '工具系統',
+      orgAll: '全部組織',
+      projectCount: '個專案',
       emptyTitle: '找不到符合條件的專案',
       emptyDescription: '試著清除搜尋條件或切換分類檢視全部作品。',
       clearFilter: '顯示全部專案',
@@ -951,6 +959,10 @@ export const MESSAGES: Record<SiteLocale, LocaleMessages> = {
       filterProtocol: 'Protocol & Backend',
       filterRuntime: 'Virtualization & Runtime',
       filterWeb: 'Web Experiments',
+      filterCommunity: 'Open Source Org',
+      filterTools: 'Systems & Tools',
+      orgAll: 'All Orgs',
+      projectCount: 'projects',
       emptyTitle: 'No matching projects',
       emptyDescription: 'Clear your search query or switch category to view all projects.',
       clearFilter: 'Show all projects',
