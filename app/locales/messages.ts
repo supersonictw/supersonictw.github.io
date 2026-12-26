@@ -165,9 +165,9 @@ export interface LocaleMessages {
 
 export const MESSAGES: Record<SiteLocale, LocaleMessages> = {
   'zh-TW': {
-    brandTitle: '倪亞',
-    brandSubtitle: 'NIA',
-    fullName: 'Nia 倪亞',
+    brandTitle: '不知火',
+    brandSubtitle: 'SHIRANUI',
+    fullName: '不知火 Shiranui',
     nav: {
       home: '首頁',
       gallery: '我的作品們',
@@ -176,8 +176,8 @@ export const MESSAGES: Record<SiteLocale, LocaleMessages> = {
       languageLabel: '正體中文'
     },
     curtain: {
-      home: 'Nia 倪亞',
-      gallery: '月夜見 · Nia',
+      home: '不知火 Shiranui',
+      gallery: '月夜見 · 不知火',
       interests: '興趣與喜好',
       locale: '湖之善良魔女',
       notFound: '躲起來偷偷睡覺 zz'
@@ -431,7 +431,7 @@ export const MESSAGES: Record<SiteLocale, LocaleMessages> = {
               id: 'onmyoji-arena',
               name: '《決戰！平安京》',
               badge: '不知火',
-              detail: '陪伴很久的 MOBA 作品，本命角色就是不知火，過去的名號也是源自於此。',
+              detail: '陪伴很久的 MOBA 作品，本命角色就是不知火，我的名號也是源自於此。',
               tags: ['MOBA', '和風', '不知火'],
               special: 'shiranui'
             },
@@ -567,9 +567,9 @@ export const MESSAGES: Record<SiteLocale, LocaleMessages> = {
     }
   },
   en: {
-    brandTitle: '倪亞',
-    brandSubtitle: 'NIA',
-    fullName: 'Nia 倪亞',
+    brandTitle: '不知火',
+    brandSubtitle: 'SHIRANUI',
+    fullName: '不知火 Shiranui',
     nav: {
       home: 'Home',
       gallery: 'Gallery',
@@ -578,8 +578,8 @@ export const MESSAGES: Record<SiteLocale, LocaleMessages> = {
       languageLabel: 'English'
     },
     curtain: {
-      home: 'Nia 倪亞',
-      gallery: 'Tsukuyomi · Nia',
+      home: '不知火 Shiranui',
+      gallery: 'Tsukuyomi · Shiranui',
       interests: 'Interests & Favorites',
       locale: 'Good Witch of the Lake',
       notFound: 'Hiding away for a nap zz'
@@ -833,7 +833,7 @@ export const MESSAGES: Record<SiteLocale, LocaleMessages> = {
               id: 'onmyoji-arena',
               name: 'Onmyoji Arena',
               badge: 'Shiranui',
-              detail: 'Longtime MOBA favorite with Shiranui as my all-time main — also the origin of my former handle.',
+              detail: 'Longtime MOBA favorite with Shiranui as my all-time main — also the origin of my handle.',
               tags: ['MOBA', 'Japanese Fantasy', 'Shiranui'],
               special: 'shiranui'
             },

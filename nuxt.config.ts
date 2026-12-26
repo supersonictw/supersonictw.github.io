@@ -39,13 +39,13 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      title: 'Nia 倪亞',
+      title: '不知火 Shiranui',
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         {
           name: 'description',
-          content: 'Nia 倪亞 — Systems Architect & Distributed Infrastructure Engineer.'
+          content: '不知火 Shiranui — Systems Architect & Distributed Infrastructure Engineer.'
         }
       ],
       link: [

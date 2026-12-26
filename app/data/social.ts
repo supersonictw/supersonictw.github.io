@@ -58,7 +58,7 @@ export const SOCIAL_LINKS: readonly SocialLink[] = [
   }
 ] as const
 
-export const PRIMARY_ALIASES = ['SuperSonic', 'Shiranui', '不知火'] as const
+export const PRIMARY_ALIASES = ['Nia', '倪亞', 'SuperSonic'] as const
 
 export const EXTRA_ALIASES = [
   'SuperSonicTW',

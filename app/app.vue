@@ -123,7 +123,7 @@ const navItems = computed<NavigationMenuItem[]>(() => [
         <p class="font-stage text-sm text-muted tracking-wide">
           &copy; {{ year }}
           <NuxtLink to="/" class="text-highlighted hover:text-primary transition-colors font-semibold">
-            Nia
+            Shiranui
           </NuxtLink>
           <span class="mx-2 text-dimmed">·</span>
           <span class="text-xs text-dimmed">{{ messages.rail.roseWhisper }}</span>

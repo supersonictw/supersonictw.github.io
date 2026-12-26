@@ -98,9 +98,9 @@ function accentIconClass(accent: 'yachiyo' | 'moonmist' | 'torii') {
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
             <div class="inline-flex items-center gap-2 font-stage text-sm tracking-[0.26em] text-primary">
-              <span>Nia</span>
+              <span>不知火</span>
               <span class="text-xs opacity-70">◇</span>
-              <span>倪亞</span>
+              <span>Shiranui</span>
             </div>
 
             <h1
