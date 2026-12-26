@@ -468,12 +468,107 @@ body {
 
 @keyframes prismPulse {
   0%, 100% {
-    opacity: 0.78;
+    opacity: 0.8;
     filter: brightness(0.96);
   }
   50% {
     opacity: 1;
-    filter: brightness(1.22);
+    filter: brightness(1.26);
+  }
+}
+
+@keyframes catWiggle {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  20% {
+    transform: rotate(-2.4deg);
+  }
+  50% {
+    transform: rotate(2.4deg);
+  }
+  80% {
+    transform: rotate(-1.4deg);
+  }
+}
+
+@keyframes fanSwayAlt {
+  0%, 100% {
+    transform: rotate(2.8deg);
+  }
+  50% {
+    transform: rotate(-2.8deg);
+  }
+}
+
+@keyframes waterShimmer {
+  0%, 100% {
+    opacity: 0.48;
+    transform: scaleX(0.94);
+  }
+  50% {
+    opacity: 0.92;
+    transform: scaleX(1.06);
+  }
+}
+
+@keyframes mistDrift {
+  0%, 100% {
+    transform: translateX(-5px);
+  }
+  50% {
+    transform: translateX(6px);
+  }
+}
+
+@keyframes shiranuiFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes twinkleSoft {
+  0%, 100% {
+    opacity: 0.28;
+    transform: scale(0.84);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes rippleBurst {
+  0% {
+    opacity: 0.85;
+    transform: scale(0.45);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.55);
+  }
+}
+
+@keyframes ponytailSway {
+  0%, 100% {
+    transform: rotate(-2.5deg);
+  }
+  50% {
+    transform: rotate(3.2deg);
+  }
+}
+
+@keyframes cloudShadowPulse {
+  0%, 100% {
+    opacity: 0.95;
+    transform: scaleX(1);
+  }
+  50% {
+    opacity: 0.68;
+    transform: scaleX(0.88);
   }
 }
 
@@ -577,6 +672,53 @@ body {
   animation: prismPulse 2.6s ease-in-out infinite;
 }
 
+.animate-cat-wiggle {
+  transform-box: view-box;
+  animation: catWiggle 0.55s ease-in-out 2;
+}
+
+.animate-fan-sway-alt {
+  transform-box: view-box;
+  animation: fanSwayAlt 5.2s ease-in-out infinite;
+}
+
+.animate-water-shimmer {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: waterShimmer 3.4s ease-in-out infinite;
+}
+
+.animate-mist-drift {
+  animation: mistDrift 7.5s ease-in-out infinite;
+}
+
+.animate-shiranui-float {
+  animation: shiranuiFloat 4.6s ease-in-out infinite;
+}
+
+.animate-twinkle-soft {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: twinkleSoft var(--tw-dur, 2.8s) ease-in-out infinite;
+}
+
+.animate-ripple-burst {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: rippleBurst 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-ponytail-sway {
+  transform-box: view-box;
+  animation: ponytailSway 4.1s ease-in-out infinite;
+}
+
+.animate-cloud-shadow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: cloudShadowPulse 3.8s ease-in-out infinite;
+}
+
 .flandre-prism-bar {
   background: linear-gradient(
     90deg,
@@ -632,8 +774,17 @@ body {
   .animate-wing-flutter,
   .animate-ember-rise,
   .animate-fan-sway,
+  .animate-fan-sway-alt,
   .animate-flandre-wing,
   .animate-prism-pulse,
+  .animate-cat-wiggle,
+  .animate-water-shimmer,
+  .animate-mist-drift,
+  .animate-shiranui-float,
+  .animate-twinkle-soft,
+  .animate-ripple-burst,
+  .animate-ponytail-sway,
+  .animate-cloud-shadow,
   .typing-cursor::after {
     animation: none !important;
   }
