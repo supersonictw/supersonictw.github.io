@@ -2,7 +2,7 @@
 <html lang="zh-TW">
 
 <head>
-    <title>不知火 Shiranui</title>
+    <title>Nia 倪亞</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <!-- ICON -->
@@ -31,56 +31,36 @@
         <div class="stage-curtain__panel stage-curtain__panel--left"></div>
         <div class="stage-curtain__panel stage-curtain__panel--right"></div>
         <div class="stage-curtain__center">
-            <svg class="wing-stage-emblem" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 171 150" fill="none">
-                <polygon class="wing-branch-poly" points="8,61 64,14 164,114 103,57 64,21 12,66" fill="#231F28" />
-                <g class="wing-crystal wing-crystal--1">
-                    <line x1="22.5" y1="53" x2="22.5" y2="61" stroke="#231F28" stroke-width="2.2" />
-                    <polygon points="22.5,60 29,76 22.5,92 16,76" fill="#5CE1E6" />
-                    <polygon class="crystal-highlight" points="22.5,60 29,76 22.5,76" fill="#95EBEF" />
+            <svg class="moon-stage-emblem" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none">
+                <defs>
+                    <linearGradient id="moonGrad" x1="48" y1="36" x2="132" y2="144" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#96C8F8" />
+                        <stop offset="52%" stop-color="#7C9AEF" />
+                        <stop offset="100%" stop-color="#B98AE0" />
+                    </linearGradient>
+                </defs>
+                <circle class="moon-halo-ring" cx="90" cy="90" r="70" stroke="url(#moonGrad)" stroke-width="1" stroke-dasharray="4 6" opacity="0.65" />
+                <g class="moon-loop">
+                    <ellipse cx="90" cy="90" rx="64" ry="26" transform="rotate(-28 90 90)" stroke="#96C8F8" stroke-width="1.2" opacity="0.6" />
                 </g>
-                <g class="wing-crystal wing-crystal--2">
-                    <line x1="38.5" y1="39" x2="38.5" y2="47" stroke="#231F28" stroke-width="2.2" />
-                    <polygon points="38.5,46 45,62 38.5,78 32,62" fill="#3876F2" />
-                    <polygon class="crystal-highlight" points="38.5,46 45,62 38.5,62" fill="#7EA6F7" />
+                <g class="moon-loop moon-loop--reverse">
+                    <ellipse cx="90" cy="90" rx="58" ry="24" transform="rotate(34 90 90)" stroke="#B98AE0" stroke-width="1.1" opacity="0.52" />
                 </g>
-                <g class="wing-crystal wing-crystal--3">
-                    <line x1="54.5" y1="26" x2="54.5" y2="35" stroke="#231F28" stroke-width="2.2" />
-                    <polygon points="54.5,34 61,50 54.5,66 48,50" fill="#8C52FF" />
-                    <polygon class="crystal-highlight" points="54.5,34 61,50 54.5,50" fill="#B58CFF" />
-                </g>
-                <g class="wing-crystal wing-crystal--4">
-                    <line x1="71.5" y1="26" x2="71.5" y2="36" stroke="#231F28" stroke-width="2.2" />
-                    <polygon points="71.5,35 78,50.5 71.5,66 65,50.5" fill="#FF66C4" />
-                    <polygon class="crystal-highlight" points="71.5,35 78,50.5 71.5,50.5" fill="#FF9CD9" />
-                </g>
-                <g class="wing-crystal wing-crystal--5">
-                    <line x1="87.5" y1="41" x2="87.5" y2="52" stroke="#231F28" stroke-width="2.2" />
-                    <polygon points="87.5,51 94,66.5 87.5,82 81,66.5" fill="#FF914D" />
-                    <polygon class="crystal-highlight" points="87.5,51 94,66.5 87.5,66.5" fill="#FFB78B" />
-                </g>
-                <g class="wing-crystal wing-crystal--6">
-                    <line x1="103.5" y1="57" x2="103.5" y2="68" stroke="#231F28" stroke-width="2.2" />
-                    <polygon points="103.5,67 110,82.5 103.5,98 97,82.5" fill="#FFDE59" />
-                    <polygon class="crystal-highlight" points="103.5,67 110,82.5 103.5,82.5" fill="#FFEA93" />
-                </g>
-                <g class="wing-crystal wing-crystal--7">
-                    <line x1="119.5" y1="74" x2="119.5" y2="84" stroke="#231F28" stroke-width="2.2" />
-                    <polygon points="119.5,83 126,98.5 119.5,114 113,98.5" fill="#7ED957" />
-                    <polygon class="crystal-highlight" points="119.5,83 126,98.5 119.5,98.5" fill="#ABE692" />
-                </g>
-                <g class="wing-crystal wing-crystal--8">
-                    <line x1="135.5" y1="90" x2="135.5" y2="100" stroke="#231F28" stroke-width="2.2" />
-                    <polygon points="135.5,99 142,114.5 135.5,130 129,114.5" fill="#5CE1E6" />
-                    <polygon class="crystal-highlight" points="135.5,99 142,114.5 135.5,114.5" fill="#95EBEF" />
-                </g>
+                <path d="M108 42A48 48 0 1 0 134 118A38 38 0 1 1 108 42Z" fill="url(#moonGrad)" />
+                <circle cx="66" cy="56" r="10" stroke="#96C8F8" stroke-width="1.6" opacity="0.85" />
+                <circle cx="118" cy="58" r="10" stroke="#B98AE0" stroke-width="1.6" opacity="0.85" />
+                <polygon class="moon-pin" points="54,74 58,82 54,90 50,82" fill="#DAB266" />
+                <polygon class="moon-pin moon-pin--2" points="126,102 129.5,109 126,116 122.5,109" fill="#DAB266" />
+                <polygon class="moon-pin moon-pin--3" points="124,78 126.5,83 124,88 121.5,83" fill="#C84D5C" opacity="0.85" />
+                <polygon class="moon-pin moon-pin--2" points="92,134 94.5,139 92,144 89.5,139" fill="#5CE1E6" opacity="0.78" />
             </svg>
-            <div class="stage-curtain__caption">綺麗な舞台の出来上がり 私独り其処で踊る</div>
+            <div class="stage-curtain__caption">Nia 倪亞</div>
         </div>
     </div>
 
     <div class="stage-rail stage-rail--left" aria-hidden="true">
         <div class="stage-rail__line"></div>
-        <div class="stage-rail__text">私独り其処で踊る</div>
+        <div class="stage-rail__text">湖之善良魔女</div>
         <div class="stage-rail__line"></div>
     </div>
     <div class="stage-rail stage-rail--right" aria-hidden="true">
@@ -97,10 +77,10 @@
     <div class="header">
         <div class="home-menu pure-menu pure-menu-horizontal pure-menu-fixed">
             <a class="pure-menu-heading" href="/" x-on:click="$store.stage.navigate($event, '/')">
-                <img class="menu-avatar" src="assets/images/avatar.jpg" alt="不知火 Shiranui" />
+                <img class="menu-avatar" src="assets/images/avatar.jpg" alt="Nia 倪亞" />
                 <span class="menu-brand-text">
-                    <span class="menu-brand-title">不知火</span>
-                    <span class="menu-brand-subtitle">Shiranui</span>
+                    <span class="menu-brand-title">倪亞</span>
+                    <span class="menu-brand-subtitle">Nia</span>
                 </span>
             </a>
             <button class="menu-toggle" type="button" aria-label="Menu"
@@ -144,8 +124,8 @@
                 </div>
             </div>
             <div class="pure-u-1 pure-u-md-1-2 pure-u-lg-3-5">
-                <h2 class="content-head content-head-ribbon">不知火 Shiranui</h2>
-                <span class="animated fadeInDown i18n">(aka. SuperSonic, SuperSonicTW, 矽, 彼岸花, 幻狐, 天神)</span>
+                <h2 class="content-head content-head-ribbon">Nia 倪亞</h2>
+                <span class="animated fadeInDown i18n">(aka. SuperSonic, SuperSonicTW, Shiranui, 不知火, 矽, 彼岸花, 幻狐, 天神)</span>
                 <p>
                     <span class="animated fadeInDown delay-2s i18n">Systems Architect &amp; Distributed Infrastructure Engineer.</span><br />
                     <span class="animated fadeInDown delay-3s i18n">Crafting high-concurrency systems &amp; network runtimes with Go, Zig, and Bun.</span><br />
@@ -246,12 +226,12 @@
         <div class="content" style="padding-bottom: 100px;">
             <h2 class="content-head is-center i18n">Copyright of my avatar</h2>
             <p class="is-center i18n">
-                The image is a character from &lt;Touhou Project&gt;.
+                The image is a character from &lt;Cosmic Princess Kaguya!&gt;.
                 To be used for personal using only, as my avatar, non profit.
             </p>
             <div class="is-center video-box">
-                <iframe src="https://www.youtube.com/embed/a_RcadbsFRc"
-                    title="緋色月下、狂咲ノ絶" frameborder="0"
+                <iframe src="https://www.youtube.com/embed/h5XQqKuek5A"
+                    title="星降る海" frameborder="0"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
@@ -261,7 +241,7 @@
         <div class="footer l-box is-center">
             &copy;
             <span x-text="$store.year"></span>
-            <a href="https://shiranui.xyz">Shiranui</a>. |
+            <a href="https://shiranui.xyz">Nia</a>. |
             <a class="i18n" href="/locale.html" x-on:click="$store.stage.navigate($event, '/locale.html')">Language
                 (English)</a>
         </div>

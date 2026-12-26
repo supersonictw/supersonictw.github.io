@@ -1,20 +1,22 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700&family=Shippori+Mincho:wght@500;600;700&display=swap');
 
 :root {
-    --stage-bg: #FAF9F6;
+    --stage-bg: #F4F7FC;
     --stage-surface: #FFFFFF;
-    --stage-surface-soft: #F5F2ED;
-    --sumi-ink: #1E1B24;
-    --sumi-secondary: #585266;
-    --sumi-muted: #857E94;
-    --scarlet: #C83E4D;
-    --scarlet-deep: #9B2836;
-    --scarlet-soft: rgba(200, 62, 77, 0.08);
-    --gold-line: rgba(216, 169, 75, 0.45);
-    --border-hairline: rgba(200, 62, 77, 0.10);
-    --border-strong: rgba(200, 62, 77, 0.20);
+    --stage-surface-soft: #ECF1FA;
+    --sumi-ink: #1E2440;
+    --sumi-secondary: #4E5675;
+    --sumi-muted: #7C84A3;
+    --scarlet: #6E8FE5;
+    --scarlet-deep: #4A66B8;
+    --scarlet-soft: rgba(110, 143, 230, 0.10);
+    --torii: #C84D5C;
+    --lavender: #B98AE0;
+    --gold-line: rgba(216, 178, 102, 0.50);
+    --border-hairline: rgba(110, 143, 230, 0.13);
+    --border-strong: rgba(110, 143, 230, 0.24);
 
-    /* Flandre Crystal Wing 8-Prism Spectrum */
+    /* 3% Flandre Crystal Prism micro-accents */
     --prism-1: #5CE1E6;
     --prism-2: #3876F2;
     --prism-3: #8C52FF;
@@ -25,14 +27,11 @@
     --prism-8: #5CE1E6;
     --prism-gradient: linear-gradient(
         90deg,
-        #5CE1E6 0%,
-        #3876F2 14%,
-        #8C52FF 28%,
-        #FF66C4 43%,
-        #FF914D 58%,
-        #FFDE59 72%,
-        #7ED957 86%,
-        #5CE1E6 100%
+        #96C8F8 0%,
+        #7398EC 30%,
+        #B98AE0 62%,
+        #E09AC2 84%,
+        #C84D5C 100%
     );
 
     --font-display: 'Shippori Mincho', 'Noto Serif TC', 'Yu Mincho', 'Hiragino Mincho ProN', Georgia, serif;
@@ -116,12 +115,12 @@ label {
     background-image:
         repeating-linear-gradient(
             90deg,
-            rgba(30, 27, 36, 0.02) 0px,
-            rgba(30, 27, 36, 0.02) 1px,
+            rgba(30, 36, 64, 0.02) 0px,
+            rgba(30, 36, 64, 0.02) 1px,
             transparent 1px,
             transparent 36px
         ),
-        radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.96), rgba(246, 243, 238, 0.98));
+        radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.96), rgba(236, 241, 250, 0.98));
     transition: transform 0.78s cubic-bezier(0.76, 0, 0.24, 1);
     will-change: transform;
 }
@@ -147,15 +146,13 @@ label {
     width: 3px;
     background: linear-gradient(
         180deg,
-        #5CE1E6 0%,
-        #3876F2 16%,
-        #8C52FF 32%,
-        #FF66C4 48%,
-        #FF914D 64%,
-        #FFDE59 80%,
-        #7ED957 100%
+        #96C8F8 0%,
+        #7398EC 30%,
+        #B98AE0 62%,
+        #E09AC2 84%,
+        #C84D5C 100%
     );
-    opacity: 0.75;
+    opacity: 0.72;
 }
 
 .stage-curtain__panel--left::after {
@@ -201,11 +198,58 @@ label {
     transform: scale(1) translateY(0);
 }
 
-.wing-stage-emblem {
-    width: 210px;
+.moon-stage-emblem {
+    width: 196px;
     height: 184px;
-    filter: drop-shadow(0 12px 24px rgba(30, 27, 36, 0.08));
-    animation: wingFloat 2.8s ease-in-out infinite alternate;
+    filter: drop-shadow(0 12px 26px rgba(30, 36, 64, 0.10));
+    animation: wingFloat 3s ease-in-out infinite alternate;
+}
+
+.moon-halo-ring {
+    transform-origin: 90px 90px;
+    animation: moonHaloPulse 3.6s ease-in-out infinite alternate;
+}
+
+.moon-loop {
+    transform-origin: 90px 90px;
+    animation: moonOrbit 12s linear infinite;
+}
+
+.moon-loop--reverse {
+    animation-direction: reverse;
+    animation-duration: 16s;
+}
+
+.moon-pin {
+    animation: crystalShimmer 2s ease-in-out infinite alternate;
+}
+
+.moon-pin--2 {
+    animation-delay: 0.55s;
+}
+
+.moon-pin--3 {
+    animation-delay: 1.1s;
+}
+
+@keyframes moonHaloPulse {
+    0% {
+        opacity: 0.45;
+        transform: scale(0.96);
+    }
+    100% {
+        opacity: 0.9;
+        transform: scale(1.03);
+    }
+}
+
+@keyframes moonOrbit {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
 }
 
 .wing-branch-poly {
@@ -744,14 +788,14 @@ a.pure-button-primary:hover::before,
 .splash-container {
     background-color: var(--stage-bg);
     background-image:
-        radial-gradient(circle at 18% 22%, rgba(92, 225, 230, 0.14) 0%, transparent 42%),
-        radial-gradient(circle at 82% 26%, rgba(255, 102, 196, 0.13) 0%, transparent 44%),
-        radial-gradient(circle at 50% 78%, rgba(255, 222, 89, 0.14) 0%, transparent 48%),
-        radial-gradient(circle at 30% 65%, rgba(140, 82, 255, 0.09) 0%, transparent 38%),
-        linear-gradient(125deg, transparent 49.4%, rgba(30, 27, 36, 0.045) 49.5%, rgba(30, 27, 36, 0.045) 50.5%, transparent 50.6%),
-        linear-gradient(55deg, transparent 49.4%, rgba(30, 27, 36, 0.045) 49.5%, rgba(30, 27, 36, 0.045) 50.5%, transparent 50.6%),
-        repeating-linear-gradient(0deg, transparent 0px, transparent 79px, rgba(30, 27, 36, 0.035) 80px),
-        repeating-linear-gradient(90deg, transparent 0px, transparent 79px, rgba(30, 27, 36, 0.035) 80px);
+        radial-gradient(circle at 18% 20%, rgba(150, 200, 248, 0.24) 0%, transparent 44%),
+        radial-gradient(circle at 82% 24%, rgba(185, 138, 224, 0.18) 0%, transparent 46%),
+        radial-gradient(circle at 52% 84%, rgba(200, 77, 92, 0.08) 0%, transparent 46%),
+        radial-gradient(circle at 30% 66%, rgba(115, 152, 236, 0.12) 0%, transparent 40%),
+        linear-gradient(125deg, transparent 49.4%, rgba(30, 36, 64, 0.03) 49.5%, rgba(30, 36, 64, 0.03) 50.5%, transparent 50.6%),
+        linear-gradient(55deg, transparent 49.4%, rgba(30, 36, 64, 0.03) 49.5%, rgba(30, 36, 64, 0.03) 50.5%, transparent 50.6%),
+        repeating-linear-gradient(0deg, transparent 0px, transparent 79px, rgba(30, 36, 64, 0.025) 80px),
+        repeating-linear-gradient(90deg, transparent 0px, transparent 79px, rgba(30, 36, 64, 0.025) 80px);
     z-index: 1;
     overflow: hidden;
     width: 100%;
@@ -764,29 +808,28 @@ a.pure-button-primary:hover::before,
     justify-content: center;
 }
 
-/* Subtle stage spotlight arch in hero background */
 .splash-container::before {
     content: "";
     position: absolute;
-    width: 560px;
-    height: 560px;
+    width: 580px;
+    height: 580px;
     border-radius: 50%;
-    border: 1px solid rgba(200, 62, 77, 0.10);
-    box-shadow: inset 0 0 80px rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(110, 143, 230, 0.16);
+    box-shadow:
+        inset 0 0 90px rgba(255, 255, 255, 0.92),
+        0 0 60px rgba(150, 200, 248, 0.18);
     pointer-events: none;
 }
 
 .splash-container::after {
     content: "";
     position: absolute;
-    width: 280px;
-    height: 245px;
-    top: 13%;
-    right: 11%;
-    background: url('../images/wing.svg') no-repeat center / contain;
-    opacity: 0.14;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    border: 1px dashed rgba(185, 138, 224, 0.20);
     pointer-events: none;
-    animation: wingFloat 4s ease-in-out infinite alternate;
+    animation: moonOrbit 48s linear infinite;
 }
 
 .splash {
@@ -798,19 +841,19 @@ a.pure-button-primary:hover::before,
     text-align: center;
     padding: 2.2rem 1.5rem;
     background:
-        var(--prism-gradient) top center / 100% 2px no-repeat,
-        rgba(255, 255, 255, 0.84);
+        var(--prism-gradient) top center / 100% 2.5px no-repeat,
+        rgba(255, 255, 255, 0.86);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(200, 62, 77, 0.15);
+    border: 1px solid rgba(110, 143, 230, 0.20);
     box-shadow:
-        0 24px 60px rgba(30, 27, 36, 0.06),
-        0 4px 20px rgba(200, 62, 77, 0.04),
+        0 24px 60px rgba(30, 36, 64, 0.07),
+        0 4px 20px rgba(110, 143, 230, 0.06),
         inset 0 0 0 1px rgba(255, 255, 255, 0.92);
 }
 
 .splash::before {
-    content: "Shiranui ◇  不知火";
+    content: "Nia ◇  倪亞";
     display: block;
     font-family: var(--font-display);
     font-size: 0.72rem;
@@ -827,7 +870,7 @@ a.pure-button-primary:hover::before,
     color: var(--sumi-ink);
     border-top: 1px solid transparent;
     border-bottom: 1px solid transparent;
-    border-image: linear-gradient(90deg, transparent 4%, rgba(200, 62, 77, 0.28) 50%, transparent 96%) 1;
+    border-image: linear-gradient(90deg, transparent 4%, rgba(110, 143, 230, 0.32) 50%, transparent 96%) 1;
     padding: 0.85em 1.2em;
     margin: 0 auto 0.9em;
     line-height: 1.55;
@@ -972,9 +1015,10 @@ a.pure-button-primary:hover::before,
 .ribbon {
     background-color: var(--stage-bg);
     background-image:
-        radial-gradient(circle at 22% 50%, rgba(200, 62, 77, 0.06) 0%, transparent 48%),
-        radial-gradient(circle at 78% 30%, rgba(92, 225, 230, 0.09) 0%, transparent 45%),
-        linear-gradient(135deg, rgba(255, 255, 255, 0.92) 0%, rgba(249, 246, 240, 0.96) 100%);
+        radial-gradient(circle at 22% 50%, rgba(150, 200, 248, 0.14) 0%, transparent 48%),
+        radial-gradient(circle at 78% 30%, rgba(185, 138, 224, 0.11) 0%, transparent 46%),
+        radial-gradient(circle at 60% 88%, rgba(200, 77, 92, 0.05) 0%, transparent 40%),
+        linear-gradient(135deg, rgba(255, 255, 255, 0.94) 0%, rgba(238, 243, 252, 0.96) 100%);
     color: var(--sumi-secondary);
     border-bottom: 1px solid var(--border-hairline);
     padding: 3.5em 1.5em;
@@ -1006,12 +1050,13 @@ a.pure-button-primary:hover::before,
 .avatar-stage-frame::after {
     content: "";
     position: absolute;
-    right: -18px;
-    bottom: -14px;
-    width: 68px;
-    height: 60px;
+    right: -14px;
+    bottom: -10px;
+    width: 52px;
+    height: 46px;
     background: url('../images/wing.svg') no-repeat center / contain;
-    filter: drop-shadow(0 4px 10px rgba(30, 27, 36, 0.15));
+    opacity: 0.72;
+    filter: drop-shadow(0 4px 10px rgba(30, 36, 64, 0.14));
     pointer-events: none;
 }
 
@@ -1269,9 +1314,9 @@ a.pure-button-primary:hover::before,
         background-color: rgba(255, 255, 255, 0.98);
         background-image:
             var(--prism-gradient),
-            radial-gradient(circle at 15% 20%, rgba(92, 225, 230, 0.12) 0%, transparent 45%),
-            radial-gradient(circle at 85% 30%, rgba(255, 102, 196, 0.12) 0%, transparent 45%),
-            radial-gradient(circle at 50% 90%, rgba(255, 222, 89, 0.12) 0%, transparent 50%);
+            radial-gradient(circle at 15% 20%, rgba(150, 200, 248, 0.18) 0%, transparent 45%),
+            radial-gradient(circle at 85% 30%, rgba(185, 138, 224, 0.14) 0%, transparent 45%),
+            radial-gradient(circle at 50% 90%, rgba(200, 77, 92, 0.08) 0%, transparent 50%);
         background-repeat: no-repeat;
         background-position: bottom center, center, center, center;
         background-size: 100% 2.5px, 100% 100%, 100% 100%, 100% 100%;
@@ -1295,7 +1340,7 @@ a.pure-button-primary:hover::before,
     }
 
     .home-menu__nav::after {
-        content: "◇  綺麗な舞台の出来上がり  ◇";
+        content: "◇  Nia · 倪亞  ◇";
         display: block;
         width: 100%;
         text-align: center;
@@ -1325,7 +1370,7 @@ a.pure-button-primary:hover::before,
         background: transparent !important;
         border: none;
         border-bottom: 1px solid transparent;
-        border-image: linear-gradient(90deg, transparent 8%, rgba(200, 62, 77, 0.18) 50%, transparent 92%) 1;
+        border-image: linear-gradient(90deg, transparent 8%, rgba(110, 143, 230, 0.22) 50%, transparent 92%) 1;
         color: var(--sumi-ink) !important;
         font-family: var(--font-display);
         font-size: 1.05rem;
@@ -1371,11 +1416,9 @@ a.pure-button-primary:hover::before,
     }
 
     .splash-container::after {
-        width: 180px;
-        height: 160px;
-        right: 4%;
-        top: 10%;
-        opacity: 0.10;
+        width: 240px;
+        height: 240px;
+        opacity: 0.8;
     }
 
     .splash {
