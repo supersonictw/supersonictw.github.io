@@ -135,15 +135,15 @@ function accentBadgeColor(accent: 'yachiyo' | 'moonmist' | 'torii') {
             </h2>
           </div>
 
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-            <InterestsRagdollCatStage />
-            <InterestsFluffyCloudBuddy />
-            <InterestsUsagiBuddyStage />
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <InterestsShiranuiEmberStage />
+            <InterestsFlandreCrystalStage />
           </div>
 
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-            <InterestsFlandreCrystalStage />
-            <InterestsShiranuiEmberStage />
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <InterestsUsagiBuddyStage />
+            <InterestsRagdollCatStage />
+            <InterestsFluffyCloudBuddy />
           </div>
         </section>
 
