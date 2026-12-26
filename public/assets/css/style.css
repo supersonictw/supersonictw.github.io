@@ -83,6 +83,10 @@ label {
     font-weight: 600;
 }
 
+[x-cloak] {
+    display: none !important;
+}
+
 .pure-img-responsive {
     max-width: 100%;
     height: auto;
@@ -984,6 +988,87 @@ a.pure-button-primary:hover::before,
     border-left: 3px solid var(--scarlet);
     padding-left: 0.65em;
     margin-top: 0.4em;
+    margin-bottom: 0.65em;
+}
+
+.alias-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.42rem;
+    margin: 0 0 1.2rem;
+}
+
+.alias-bar__label {
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    letter-spacing: 0.14em;
+    color: var(--sumi-muted);
+    margin-right: 0.18rem;
+}
+
+.alias-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.12rem 0.66rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px solid rgba(110, 143, 230, 0.24);
+    color: var(--sumi-ink);
+    font-family: var(--font-display);
+    font-size: 0.82rem;
+    letter-spacing: 0.05em;
+    line-height: 1.5;
+    box-shadow: 0 2px 8px rgba(30, 36, 64, 0.04);
+    transition: border-color 0.22s ease, background-color 0.22s ease, transform 0.22s ease;
+}
+
+.alias-chip--extra {
+    background: rgba(244, 247, 252, 0.88);
+    border-color: rgba(185, 138, 224, 0.30);
+    color: var(--sumi-secondary);
+}
+
+.alias-chip:hover {
+    border-color: var(--scarlet);
+    background: rgba(255, 255, 255, 0.96);
+    transform: translateY(-1px);
+}
+
+.alias-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2.15rem;
+    padding: 0.12rem 0.56rem;
+    border-radius: 999px;
+    background: rgba(110, 143, 230, 0.10);
+    border: 1px dashed rgba(110, 143, 230, 0.42);
+    color: var(--scarlet-deep);
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    line-height: 1.5;
+    cursor: pointer;
+    transition: background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease, transform 0.22s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.alias-toggle:hover,
+.alias-toggle:focus {
+    outline: none;
+    background: rgba(110, 143, 230, 0.18);
+    border-style: solid;
+    border-color: var(--scarlet);
+    transform: translateY(-1px);
+}
+
+.alias-toggle.is-open {
+    background: rgba(185, 138, 224, 0.14);
+    border-style: solid;
+    border-color: rgba(185, 138, 224, 0.50);
+    color: var(--sumi-ink);
 }
 
 .content-subhead {
