@@ -1,0 +1,254 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme static {
+  --font-sans: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Shippori Mincho', 'Noto Serif TC', 'Yu Mincho', 'Hiragino Mincho ProN', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* 95% Tsukimi Yachiyo Moonlight Ice-Blue */
+  --color-yachiyo-50: #f2f7ff;
+  --color-yachiyo-100: #e3eeff;
+  --color-yachiyo-200: #c7dcfe;
+  --color-yachiyo-300: #9dc2fc;
+  --color-yachiyo-400: #7da5f8;
+  --color-yachiyo-500: #5c83ec;
+  --color-yachiyo-600: #4364dc;
+  --color-yachiyo-700: #364ec4;
+  --color-yachiyo-800: #2f429e;
+  --color-yachiyo-900: #2a3a7d;
+  --color-yachiyo-950: #1b244e;
+
+  /* Yachiyo Moon-Mist Lavender */
+  --color-moonmist-50: #faf5ff;
+  --color-moonmist-100: #f3e8ff;
+  --color-moonmist-200: #e7d3fd;
+  --color-moonmist-300: #d5b2fa;
+  --color-moonmist-400: #be8af1;
+  --color-moonmist-500: #a564e4;
+  --color-moonmist-600: #8c46cc;
+  --color-moonmist-700: #7536ad;
+  --color-moonmist-800: #612e8d;
+  --color-moonmist-900: #502773;
+  --color-moonmist-950: #321250;
+
+  /* Torii Vermilion Accent */
+  --color-torii-50: #fff1f3;
+  --color-torii-100: #ffe2e6;
+  --color-torii-200: #ffc9d2;
+  --color-torii-300: #fda0b0;
+  --color-torii-400: #f76d85;
+  --color-torii-500: #d94c63;
+  --color-torii-600: #c1354f;
+  --color-torii-700: #a2273f;
+  --color-torii-800: #872338;
+  --color-torii-900: #732133;
+  --color-torii-950: #400d18;
+}
+
+:root {
+  --ui-radius: 0.375rem;
+  --ui-container: 76rem;
+  --ui-header-height: 4rem;
+
+  /* Moonlight Day (Light Mode) */
+  --ui-bg: #f4f7fc;
+  --ui-bg-muted: #eaf0fa;
+  --ui-bg-elevated: #ffffff;
+  --ui-bg-accented: #e2ebfa;
+  --ui-text: #1e2440;
+  --ui-text-highlighted: #11162b;
+  --ui-text-muted: #566080;
+  --ui-text-toned: #3b4463;
+  --ui-border: rgba(92, 131, 236, 0.18);
+  --ui-border-muted: rgba(92, 131, 236, 0.10);
+  --ui-border-accented: rgba(92, 131, 236, 0.34);
+
+  --tsukuyomi-hairpin: rgba(216, 178, 102, 0.56);
+  --tsukuyomi-torii: #c84d5c;
+  --tsukuyomi-gradient: linear-gradient(
+    90deg,
+    #96c8f8 0%,
+    #7398ec 30%,
+    #b98ae0 62%,
+    #e09ac2 84%,
+    #c84d5c 100%
+  );
+  --tsukuyomi-vertical-gradient: linear-gradient(
+    180deg,
+    #96c8f8 0%,
+    #7398ec 30%,
+    #b98ae0 62%,
+    #e09ac2 84%,
+    #c84d5c 100%
+  );
+  --tsukuyomi-curtain-surface: radial-gradient(
+    circle at 50% 45%,
+    rgba(255, 255, 255, 0.98),
+    rgba(236, 241, 250, 0.99)
+  );
+  --tsukuyomi-hero-glow:
+    radial-gradient(circle at 18% 20%, rgba(150, 200, 248, 0.24) 0%, transparent 45%),
+    radial-gradient(circle at 82% 24%, rgba(185, 138, 224, 0.18) 0%, transparent 46%),
+    radial-gradient(circle at 56% 88%, rgba(200, 77, 92, 0.08) 0%, transparent 44%);
+}
+
+.dark {
+  /* Tsukuyomi Nocturne (Default Dark Mode) */
+  --ui-bg: #0b1022;
+  --ui-bg-muted: #101730;
+  --ui-bg-elevated: #141d3b;
+  --ui-bg-accented: #1c2850;
+  --ui-text: #e6edfc;
+  --ui-text-highlighted: #f7faff;
+  --ui-text-muted: #98a6cc;
+  --ui-text-toned: #c2cee8;
+  --ui-border: rgba(150, 200, 248, 0.14);
+  --ui-border-muted: rgba(150, 200, 248, 0.08);
+  --ui-border-accented: rgba(190, 138, 241, 0.34);
+
+  --tsukuyomi-hairpin: rgba(223, 185, 110, 0.45);
+  --tsukuyomi-torii: #e26274;
+  --tsukuyomi-curtain-surface: radial-gradient(
+    circle at 50% 42%,
+    rgba(24, 34, 68, 0.98),
+    rgba(11, 16, 34, 0.99)
+  );
+  --tsukuyomi-hero-glow:
+    radial-gradient(circle at 16% 18%, rgba(125, 165, 248, 0.18) 0%, transparent 44%),
+    radial-gradient(circle at 82% 22%, rgba(190, 138, 241, 0.16) 0%, transparent 46%),
+    radial-gradient(circle at 62% 86%, rgba(217, 76, 99, 0.14) 0%, transparent 44%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--ui-bg);
+  color: var(--ui-text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-stage {
+  font-family: var(--font-serif);
+}
+
+.tsukuyomi-hairline {
+  background: var(--tsukuyomi-gradient);
+}
+
+.tsukuyomi-backdrop {
+  background-image: var(--tsukuyomi-hero-glow);
+}
+
+.tsukuyomi-grid {
+  background-image:
+    repeating-linear-gradient(0deg, transparent 0px, transparent 79px, rgba(150, 200, 248, 0.04) 80px),
+    repeating-linear-gradient(90deg, transparent 0px, transparent 79px, rgba(150, 200, 248, 0.04) 80px);
+}
+
+.tsukuyomi-frame {
+  box-shadow:
+    0 24px 64px rgba(4, 8, 22, 0.45),
+    inset 0 0 0 1px var(--tsukuyomi-hairpin);
+}
+
+:root:not(.dark) .tsukuyomi-frame {
+  box-shadow:
+    0 20px 52px rgba(30, 36, 64, 0.10),
+    inset 0 0 0 1px var(--tsukuyomi-hairpin);
+}
+
+.stage-rail-text {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+.flandre-gem {
+  width: 5px;
+  height: 10px;
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+@keyframes moonOrbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes moonFloat {
+  0% {
+    transform: translateY(0px);
+  }
+  100% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes moonPinTwinkle {
+  0% {
+    opacity: 0.45;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes cursorBlink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+.animate-moon-orbit {
+  animation: moonOrbit 42s linear infinite;
+}
+
+.animate-moon-orbit-fast {
+  transform-origin: 90px 90px;
+  animation: moonOrbit 14s linear infinite;
+}
+
+.animate-moon-orbit-reverse {
+  transform-origin: 90px 90px;
+  animation: moonOrbit 18s linear infinite reverse;
+}
+
+.animate-moon-float {
+  animation: moonFloat 3.2s ease-in-out infinite alternate;
+}
+
+.animate-pin-twinkle {
+  animation: moonPinTwinkle 2.2s ease-in-out infinite alternate;
+}
+
+.typing-cursor::after {
+  content: "";
+  display: inline-block;
+  width: 2px;
+  height: 1.02em;
+  background-color: var(--tsukuyomi-torii);
+  margin-left: 5px;
+  vertical-align: -0.14em;
+  animation: cursorBlink 0.9s steps(2, start) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-moon-orbit,
+  .animate-moon-orbit-fast,
+  .animate-moon-orbit-reverse,
+  .animate-moon-float,
+  .animate-pin-twinkle,
+  .typing-cursor::after {
+    animation: none !important;
+  }
+}

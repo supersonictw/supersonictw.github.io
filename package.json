@@ -1,11 +1,27 @@
 {
   "name": "supersonictw",
-  "version": "0.0.1",
-  "description": "This is my page which to introduce me with my experiences and abilities.",
+  "private": true,
+  "type": "module",
+  "description": "Personal website of Nia 倪亞 (shiranui.xyz)",
   "scripts": {
-    "start": "serve public/"
+    "build": "nuxt build",
+    "dev": "nuxt dev --host 127.0.0.1",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview --host 127.0.0.1",
+    "postinstall": "nuxt prepare",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@nuxt/ui": "^4.13.3",
+    "nuxt": "^4.7.1",
+    "tailwindcss": "^4.3.5",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
   },
   "devDependencies": {
-    "serve": "^14.2.4"
+    "@iconify-json/lucide": "^1.2.40",
+    "@iconify-json/simple-icons": "^1.2.40",
+    "typescript": "^5.8.0",
+    "vue-tsc": "^2.2.8"
   }
 }

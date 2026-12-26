@@ -1,0 +1,66 @@
+export default defineNuxtConfig({
+  compatibilityDate: '2025-05-15',
+  devtools: { enabled: false },
+  modules: ['@nuxt/ui'],
+  css: ['~/assets/css/main.css'],
+
+  vite: {
+    server: {
+      allowedHosts: ['.devtunnels.ms']
+    }
+  },
+
+  ui: {
+    experimental: {
+      componentDetection: true
+    }
+  },
+
+  colorMode: {
+    preference: 'dark',
+    fallback: 'dark',
+    classSuffix: ''
+  },
+
+  fonts: {
+    families: [
+      { name: 'Shippori Mincho', provider: 'google', weights: [500, 600, 700] },
+      { name: 'Noto Serif TC', provider: 'google', weights: [500, 600, 700] },
+      { name: 'Noto Sans TC', provider: 'google', weights: [400, 500, 700] },
+      { name: 'JetBrains Mono', provider: 'google', weights: [400, 500] }
+    ]
+  },
+
+  icon: {
+    clientBundle: {
+      scan: true
+    }
+  },
+
+  app: {
+    head: {
+      title: 'Nia 倪亞',
+      meta: [
+        { charset: 'utf-8' },
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        {
+          name: 'description',
+          content: 'Nia 倪亞 — Systems Architect & Distributed Infrastructure Engineer.'
+        }
+      ],
+      link: [
+        { rel: 'shortcut icon', href: '/assets/images/logo.png' },
+        { rel: 'apple-touch-icon', href: '/assets/images/logo.png' },
+        { rel: 'icon', sizes: '192x192', href: '/assets/images/logo.png' }
+      ]
+    }
+  },
+
+  nitro: {
+    preset: 'github-pages',
+    prerender: {
+      routes: ['/', '/gallery', '/locale', '/404.html'],
+      crawlLinks: true
+    }
+  }
+})
