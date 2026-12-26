@@ -70,10 +70,6 @@ function resolveLinkLabel(title: string) {
         <div class="w-16 h-[2px] tsukuyomi-hairline mx-auto my-4" aria-hidden="true" />
         <p class="text-sm sm:text-base text-muted">
           {{ messages.gallery.description }}
-          <span class="mx-1.5 opacity-60">·</span>
-          <span class="font-mono text-xs text-primary">
-            {{ filteredProjects.length }} / {{ PROJECTS.length }} {{ messages.gallery.projectCount }}
-          </span>
         </p>
       </div>
 
@@ -136,7 +132,7 @@ function resolveLinkLabel(title: string) {
                 class="inline-flex items-center gap-1 font-mono text-[11px] text-muted"
               >
                 <UIcon name="i-lucide-star" class="size-3 text-warning" />
-                {{ project.stars }}
+                {{ project.stars.toLocaleString() }}
               </span>
             </div>
 

@@ -7,6 +7,7 @@ export interface ProjectLink {
 export type ProjectCategory = 'protocol' | 'runtime' | 'web' | 'community' | 'tools'
 
 export type ProjectOrg =
+  | 'upstream'
   | 'supersonictw'
   | 'EXALAB'
   | 'star-inc'
@@ -35,6 +36,7 @@ export interface ProjectItem {
 }
 
 export const PROJECT_ORGS: readonly ProjectOrg[] = [
+  'upstream',
   'supersonictw',
   'EXALAB',
   'star-inc',
@@ -50,6 +52,37 @@ export const PROJECT_ORGS: readonly ProjectOrg[] = [
 ] as const
 
 export const PROJECTS: readonly ProjectItem[] = [
+  // === Upstream Contributions ===
+  {
+    id: 'gpt4all',
+    title: 'GPT4All',
+    org: 'upstream',
+    stars: 77336,
+    description: {
+      en: 'Open-source local LLM ecosystem for running models directly on consumer devices (nomic-ai/gpt4all).',
+      'zh-TW': '於終端設備離線執行本地端大型語言模型的知名開源生態系（nomic-ai/gpt4all，曾任核心維護者）。'
+    },
+    category: 'runtime',
+    tags: ['C++', 'Local LLM', 'nomic-ai'],
+    links: [
+      { title: 'Go', href: 'https://nomic.ai/gpt4all', primary: true },
+      { title: 'Source Code', href: 'https://github.com/nomic-ai/gpt4all' }
+    ]
+  },
+  {
+    id: 'nanoclaw',
+    title: 'NanoClaw',
+    org: 'upstream',
+    stars: 31350,
+    description: {
+      en: 'Lightweight self-hosted container-isolated personal assistant across chat platforms (nanocoai/nanoclaw).',
+      'zh-TW': '輕量自架、容器隔離的跨平台個人助理框架（nanocoai/nanoclaw）。'
+    },
+    category: 'community',
+    tags: ['TypeScript', 'Containers', 'nanocoai'],
+    links: [{ title: 'Source Code', href: 'https://github.com/nanocoai/nanoclaw', primary: true }]
+  },
+
   // === EXALAB ===
   {
     id: 'anlinux-app',
