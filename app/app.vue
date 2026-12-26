@@ -30,6 +30,11 @@ const navItems = computed<NavigationMenuItem[]>(() => [
     active: route.path.startsWith('/gallery')
   },
   {
+    label: messages.value.nav.interests,
+    to: '/interests',
+    active: route.path.startsWith('/interests')
+  },
+  {
     label: messages.value.nav.locale,
     to: '/locale',
     active: route.path.startsWith('/locale')

@@ -5,6 +5,7 @@ const route = useRoute()
 
 const caption = computed(() => {
   if (route.path.startsWith('/gallery')) return messages.value.curtain.gallery
+  if (route.path.startsWith('/interests')) return messages.value.curtain.interests
   if (route.path.startsWith('/locale')) return messages.value.curtain.locale
   return messages.value.curtain.home
 })

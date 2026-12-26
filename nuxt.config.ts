@@ -59,7 +59,7 @@ export default defineNuxtConfig({
   nitro: {
     preset: 'github-pages',
     prerender: {
-      routes: ['/', '/gallery', '/locale', '/404.html'],
+      routes: ['/', '/gallery', '/interests', '/locale', '/404.html'],
       crawlLinks: true
     }
   }
