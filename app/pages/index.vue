@@ -139,7 +139,7 @@ function accentIconClass(accent: 'yachiyo' | 'moonmist' | 'torii') {
             <div class="relative p-3 bg-elevated/90 border border-default tsukuyomi-frame">
               <div class="absolute -top-[3px] inset-x-5 h-[3px] tsukuyomi-hairline" aria-hidden="true" />
               <img
-                src="/assets/images/avatar.jpg"
+                src="/assets/images/avatar.webp"
                 :alt="messages.fullName"
                 width="300"
                 height="300"

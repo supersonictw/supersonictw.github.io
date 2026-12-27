@@ -67,7 +67,7 @@ onBeforeUnmount(() => {
 
         <div class="overflow-hidden rounded-lg bg-white aspect-square">
           <img
-            src="/assets/images/interests/shiranui.jpg"
+            src="/assets/images/interests/shiranui.webp"
             :alt="messages.interests.shiranui.title"
             class="w-full h-full object-cover transition-transform duration-300"
             :class="isDancing ? 'scale-[1.06]' : 'group-hover:scale-[1.03]'"

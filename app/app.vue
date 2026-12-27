@@ -57,7 +57,7 @@ const navItems = computed<NavigationMenuItem[]>(() => [
       <template #title>
         <span class="inline-flex items-center gap-2.5 group">
           <img
-            src="/assets/images/avatar.jpg"
+            src="/assets/images/avatar.webp"
             :alt="messages.fullName"
             width="34"
             height="34"

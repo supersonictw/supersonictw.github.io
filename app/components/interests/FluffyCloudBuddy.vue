@@ -67,7 +67,7 @@ onBeforeUnmount(() => {
 
         <div class="overflow-hidden rounded-lg bg-white aspect-square">
           <img
-            src="/assets/images/interests/cinnamoroll.jpg"
+            src="/assets/images/interests/cinnamoroll.webp"
             :alt="messages.interests.cloudBuddy.title"
             class="w-full h-full object-cover transition-transform duration-300"
             :class="isHopping ? '-translate-y-1.5 scale-[1.06]' : 'group-hover:scale-[1.03]'"

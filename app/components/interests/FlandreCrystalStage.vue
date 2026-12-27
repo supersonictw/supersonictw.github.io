@@ -67,7 +67,7 @@ onBeforeUnmount(() => {
 
         <div class="overflow-hidden rounded-lg bg-white aspect-square">
           <img
-            src="/assets/images/interests/flandre.jpg"
+            src="/assets/images/interests/flandre.webp"
             :alt="messages.interests.flandre.title"
             class="w-full h-full object-cover transition-transform duration-300"
             :class="isGlowing ? 'scale-[1.06]' : 'group-hover:scale-[1.03]'"

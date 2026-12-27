@@ -67,7 +67,7 @@ onBeforeUnmount(() => {
 
         <div class="overflow-hidden rounded-lg bg-white aspect-square">
           <img
-            src="/assets/images/interests/ragdoll.jpg"
+            src="/assets/images/interests/ragdoll.webp"
             :alt="messages.interests.ragdoll.title"
             class="w-full h-full object-cover transition-transform duration-300"
             :class="isPetting ? 'scale-[1.06]' : 'group-hover:scale-[1.03]'"

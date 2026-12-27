@@ -67,7 +67,7 @@ onBeforeUnmount(() => {
 
         <div class="overflow-hidden rounded-lg bg-white aspect-square">
           <img
-            src="/assets/images/interests/usagi.jpg"
+            src="/assets/images/interests/usagi.webp"
             :alt="messages.interests.usagi.title"
             class="w-full h-full object-cover transition-transform duration-300"
             :class="isExcited ? '-translate-y-1.5 scale-[1.06]' : 'group-hover:scale-[1.03]'"
