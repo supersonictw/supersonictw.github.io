@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { NavigationMenuItem } from '@nuxt/ui'
 
-const { locale, messages, uiLocale, initLocale, toggleLocale } = useSiteLocale()
+const { locale, messages, uiLocale, initLocale } = useSiteLocale()
 const { isTransitioning, openCurtain, playCurtainTransition } = useStageCurtain()
 const colorMode = useColorMode()
 const route = useRoute()
@@ -41,11 +41,6 @@ const navItems = computed<NavigationMenuItem[]>(() => [
     label: messages.value.nav.interests,
     to: '/interests',
     active: route.path.startsWith('/interests')
-  },
-  {
-    label: messages.value.nav.locale,
-    to: '/locale',
-    active: route.path.startsWith('/locale')
   }
 ])
 </script>
@@ -87,12 +82,12 @@ const navItems = computed<NavigationMenuItem[]>(() => [
       <template #right>
         <UButton
           icon="i-lucide-languages"
-          :label="locale === 'zh-TW' ? 'EN' : '正體中文'"
-          color="neutral"
+          :label="messages.nav.languageLabel"
+          to="/locale"
+          :color="route.path.startsWith('/locale') ? 'primary' : 'neutral'"
           variant="ghost"
           size="sm"
           :aria-label="messages.nav.locale"
-          @click="toggleLocale"
         />
         <ClientOnly>
           <UButton
@@ -120,11 +115,11 @@ const navItems = computed<NavigationMenuItem[]>(() => [
             </span>
             <UButton
               icon="i-lucide-languages"
-              :label="locale === 'zh-TW' ? 'Switch to English' : '切換為正體中文'"
+              :label="messages.nav.locale"
+              to="/locale"
               color="primary"
               variant="soft"
               size="xs"
-              @click="toggleLocale"
             />
           </div>
         </div>
