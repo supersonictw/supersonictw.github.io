@@ -116,7 +116,7 @@ export interface LocaleMessages {
         badge?: string
         detail: string
         tags?: string[]
-        special?: 'flandre' | 'csp' | 'shiranui'
+        special?: 'flandre' | 'csp' | 'shiranui' | 'kaguya'
       }>
     }>
     filterCute: string
@@ -356,7 +356,8 @@ export const MESSAGES: Record<SiteLocale, LocaleMessages> = {
               name: '《超時空輝耀姬！》',
               badge: '月見八千代',
               detail: '最貼近現在整體形象的世界觀與角色，喜歡月夜見通透的氛圍與演出。',
-              tags: ['動畫電影', '月夜見']
+              tags: ['動畫電影', '月夜見'],
+              special: 'kaguya'
             },
             {
               id: 'touhou',
@@ -762,7 +763,8 @@ export const MESSAGES: Record<SiteLocale, LocaleMessages> = {
               name: 'Cosmic Princess Kaguya!',
               badge: 'Tsukimi Yachiyo',
               detail: 'The luminous Tsukuyomi atmosphere and character closest to my current persona.',
-              tags: ['Anime Film', 'Tsukuyomi']
+              tags: ['Anime Film', 'Tsukuyomi'],
+              special: 'kaguya'
             },
             {
               id: 'touhou',

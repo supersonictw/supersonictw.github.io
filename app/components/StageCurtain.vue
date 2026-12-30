@@ -41,7 +41,16 @@ const caption = computed(() => {
       class="relative z-10 flex flex-col items-center justify-center px-4 transition-all duration-500 ease-out"
       :class="isOpen ? 'opacity-0 scale-105 -translate-y-3' : 'opacity-100 scale-100 translate-y-0'"
     >
-      <TsukuyomiMoonEmblem />
+      <div class="hidden dark:block">
+        <TsukuyomiMoonEmblem />
+      </div>
+      <img
+        src="/assets/images/wing.svg"
+        alt=""
+        width="171"
+        height="150"
+        class="block dark:hidden w-40 h-auto animate-moon-float drop-shadow-[0_12px_24px_rgba(200,62,77,0.18)]"
+      >
       <p
         class="mt-3 font-stage text-xs sm:text-sm tracking-[0.22em] text-highlighted whitespace-nowrap flex items-center gap-2"
       >

@@ -69,7 +69,7 @@ export const EXTRA_ALIASES = [
   '天神'
 ] as const
 
-/* 3% Flandre Scarlet crystal prism micro-accent palette */
+/* 3% Flandre Scarlet crystal prism micro-accent palette (shown in Dark / Yachiyo theme) */
 export const FLANDRE_PRISMS = [
   '#5CE1E6',
   '#3876F2',
@@ -79,4 +79,16 @@ export const FLANDRE_PRISMS = [
   '#FFDE59',
   '#7ED957',
   '#5CE1E6'
+] as const
+
+/* 3% Tsukimi Yachiyo moonlight gem micro-accent palette (shown in Light / Flandre theme) */
+export const YACHIYO_GEMS = [
+  '#E3EEFF',
+  '#C7DCFE',
+  '#9DC2FC',
+  '#7DA5F8',
+  '#5C83EC',
+  '#A564E4',
+  '#BE8AF1',
+  '#D5B2FA'
 ] as const

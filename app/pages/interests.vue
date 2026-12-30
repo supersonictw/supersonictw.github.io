@@ -174,13 +174,18 @@ function accentBadgeColor(accent: 'yachiyo' | 'moonmist' | 'torii') {
                 class="absolute top-0 inset-x-0 h-[2px] transition-opacity duration-300"
                 :class="[
                   accentTopClass(category.accent),
-                  item.special === 'flandre' || item.special === 'shiranui' ? 'group-hover:opacity-0' : ''
+                  item.special === 'flandre' || item.special === 'shiranui' || item.special === 'kaguya' ? 'group-hover:opacity-0' : ''
                 ]"
                 aria-hidden="true"
               />
               <div
                 v-if="item.special === 'flandre'"
                 class="absolute top-0 inset-x-0 h-[3px] flandre-prism-bar opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                aria-hidden="true"
+              />
+              <div
+                v-if="item.special === 'kaguya'"
+                class="absolute top-0 inset-x-0 h-[3px] yachiyo-moon-bar opacity-0 transition-opacity duration-300 group-hover:opacity-100"
                 aria-hidden="true"
               />
               <div

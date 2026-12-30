@@ -151,8 +151,28 @@ function accentIconClass(accent: 'yachiyo' | 'moonmist' | 'torii') {
                 aria-hidden="true"
                 width="54"
                 height="48"
-                class="pointer-events-none select-none absolute -right-3.5 -bottom-2.5 w-13 h-auto opacity-75 drop-shadow"
+                class="hidden dark:block pointer-events-none select-none absolute -right-3.5 -bottom-2.5 w-13 h-auto opacity-80 drop-shadow"
               >
+              <svg
+                viewBox="0 0 64 64"
+                width="48"
+                height="48"
+                aria-hidden="true"
+                class="block dark:hidden pointer-events-none select-none absolute -right-3 -bottom-2.5 w-11 h-11 opacity-90 drop-shadow"
+              >
+                <defs>
+                  <linearGradient id="yachiyo-charm-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#9DC2FC" />
+                    <stop offset="55%" stop-color="#7DA5F8" />
+                    <stop offset="100%" stop-color="#BE8AF1" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M39 10A22 22 0 1 0 51 44A17.5 17.5 0 1 1 39 10Z"
+                  fill="url(#yachiyo-charm-grad)"
+                />
+                <polygon points="46,16 48,21 53,23 48,25 46,30 44,25 39,23 44,21" fill="#DFB96E" />
+              </svg>
             </div>
           </div>
         </div>

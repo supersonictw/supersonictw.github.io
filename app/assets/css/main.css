@@ -51,21 +51,75 @@
   --ui-container: 76rem;
   --ui-header-height: 4rem;
 
-  /* Moonlight Day (Light Mode) */
-  --ui-bg: #f4f7fc;
-  --ui-bg-muted: #eaf0fa;
+  /* Flandre Scarlet (Day / Light Mode) */
+  --ui-bg: #faf9f6;
+  --ui-bg-muted: #f5f2ed;
   --ui-bg-elevated: #ffffff;
-  --ui-bg-accented: #e2ebfa;
-  --ui-text: #1e2440;
-  --ui-text-highlighted: #11162b;
-  --ui-text-muted: #566080;
-  --ui-text-toned: #3b4463;
-  --ui-border: rgba(92, 131, 236, 0.18);
-  --ui-border-muted: rgba(92, 131, 236, 0.10);
-  --ui-border-accented: rgba(92, 131, 236, 0.34);
+  --ui-bg-accented: #efeae2;
+  --ui-text: #3d3749;
+  --ui-text-highlighted: #1e1b24;
+  --ui-text-muted: #6e677c;
+  --ui-text-toned: #585266;
+  --ui-border: rgba(200, 62, 77, 0.14);
+  --ui-border-muted: rgba(200, 62, 77, 0.08);
+  --ui-border-accented: rgba(200, 62, 77, 0.28);
+  --ui-primary: #c83e4d;
+  --ui-secondary: #b9892f;
 
-  --tsukuyomi-hairpin: rgba(216, 178, 102, 0.56);
-  --tsukuyomi-torii: #c84d5c;
+  --tsukuyomi-hairpin: rgba(216, 169, 75, 0.45);
+  --tsukuyomi-torii: #c83e4d;
+  --tsukuyomi-gradient: linear-gradient(
+    90deg,
+    #5ce1e6 0%,
+    #3876f2 14%,
+    #8c52ff 28%,
+    #ff66c4 43%,
+    #ff914d 58%,
+    #ffde59 72%,
+    #7ed957 86%,
+    #5ce1e6 100%
+  );
+  --tsukuyomi-vertical-gradient: linear-gradient(
+    180deg,
+    #5ce1e6 0%,
+    #3876f2 14%,
+    #8c52ff 28%,
+    #ff66c4 43%,
+    #ff914d 58%,
+    #ffde59 72%,
+    #7ed957 86%,
+    #5ce1e6 100%
+  );
+  --tsukuyomi-curtain-surface: radial-gradient(
+    circle at 50% 45%,
+    rgba(255, 255, 255, 0.99),
+    rgba(245, 242, 237, 0.99)
+  );
+  --tsukuyomi-hero-glow:
+    radial-gradient(circle at 16% 18%, rgba(92, 225, 230, 0.13) 0%, transparent 42%),
+    radial-gradient(circle at 84% 22%, rgba(255, 102, 196, 0.11) 0%, transparent 44%),
+    radial-gradient(circle at 54% 86%, rgba(255, 222, 89, 0.12) 0%, transparent 45%),
+    radial-gradient(circle at 72% 76%, rgba(200, 62, 77, 0.08) 0%, transparent 40%);
+}
+
+.dark {
+  /* Tsukuyomi Nocturne (Default Dark Mode — Yachiyo) */
+  --ui-bg: #0b1022;
+  --ui-bg-muted: #101730;
+  --ui-bg-elevated: #141d3b;
+  --ui-bg-accented: #1c2850;
+  --ui-text: #e6edfc;
+  --ui-text-highlighted: #f7faff;
+  --ui-text-muted: #98a6cc;
+  --ui-text-toned: #c2cee8;
+  --ui-border: rgba(150, 200, 248, 0.14);
+  --ui-border-muted: rgba(150, 200, 248, 0.08);
+  --ui-border-accented: rgba(190, 138, 241, 0.34);
+  --ui-primary: var(--color-yachiyo-400);
+  --ui-secondary: var(--color-moonmist-400);
+
+  --tsukuyomi-hairpin: rgba(223, 185, 110, 0.45);
+  --tsukuyomi-torii: #e26274;
   --tsukuyomi-gradient: linear-gradient(
     90deg,
     #96c8f8 0%,
@@ -82,33 +136,6 @@
     #e09ac2 84%,
     #c84d5c 100%
   );
-  --tsukuyomi-curtain-surface: radial-gradient(
-    circle at 50% 45%,
-    rgba(255, 255, 255, 0.98),
-    rgba(236, 241, 250, 0.99)
-  );
-  --tsukuyomi-hero-glow:
-    radial-gradient(circle at 18% 20%, rgba(150, 200, 248, 0.24) 0%, transparent 45%),
-    radial-gradient(circle at 82% 24%, rgba(185, 138, 224, 0.18) 0%, transparent 46%),
-    radial-gradient(circle at 56% 88%, rgba(200, 77, 92, 0.08) 0%, transparent 44%);
-}
-
-.dark {
-  /* Tsukuyomi Nocturne (Default Dark Mode) */
-  --ui-bg: #0b1022;
-  --ui-bg-muted: #101730;
-  --ui-bg-elevated: #141d3b;
-  --ui-bg-accented: #1c2850;
-  --ui-text: #e6edfc;
-  --ui-text-highlighted: #f7faff;
-  --ui-text-muted: #98a6cc;
-  --ui-text-toned: #c2cee8;
-  --ui-border: rgba(150, 200, 248, 0.14);
-  --ui-border-muted: rgba(150, 200, 248, 0.08);
-  --ui-border-accented: rgba(190, 138, 241, 0.34);
-
-  --tsukuyomi-hairpin: rgba(223, 185, 110, 0.45);
-  --tsukuyomi-torii: #e26274;
   --tsukuyomi-curtain-surface: radial-gradient(
     circle at 50% 42%,
     rgba(24, 34, 68, 0.98),
@@ -146,8 +173,24 @@ body {
 
 .tsukuyomi-grid {
   background-image:
+    repeating-linear-gradient(0deg, transparent 0px, transparent 79px, rgba(200, 62, 77, 0.045) 80px),
+    repeating-linear-gradient(90deg, transparent 0px, transparent 79px, rgba(200, 62, 77, 0.045) 80px);
+}
+
+.dark .tsukuyomi-grid {
+  background-image:
     repeating-linear-gradient(0deg, transparent 0px, transparent 79px, rgba(150, 200, 248, 0.04) 80px),
     repeating-linear-gradient(90deg, transparent 0px, transparent 79px, rgba(150, 200, 248, 0.04) 80px);
+}
+
+.yachiyo-moon-bar {
+  background: linear-gradient(
+    90deg,
+    #96c8f8 0%,
+    #7398ec 32%,
+    #b98ae0 68%,
+    #e09ac2 100%
+  );
 }
 
 .tsukuyomi-frame {
