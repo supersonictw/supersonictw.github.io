@@ -8,7 +8,7 @@ const route = useRoute()
 
 function toggleColorModeWithCurtain() {
   const next = colorMode.value === 'dark' ? 'light' : 'dark'
-  playCurtainTransition(() => {
+  playCurtainTransition(next, () => {
     colorMode.preference = next
   })
 }
