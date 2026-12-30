@@ -2,8 +2,16 @@
 import type { NavigationMenuItem } from '@nuxt/ui'
 
 const { locale, messages, uiLocale, initLocale, toggleLocale } = useSiteLocale()
-const { openCurtain } = useStageCurtain()
+const { isTransitioning, openCurtain, playCurtainTransition } = useStageCurtain()
+const colorMode = useColorMode()
 const route = useRoute()
+
+function toggleColorModeWithCurtain() {
+  const next = colorMode.value === 'dark' ? 'light' : 'dark'
+  playCurtainTransition(() => {
+    colorMode.preference = next
+  })
+}
 
 const year = new Date().getFullYear()
 
@@ -86,7 +94,20 @@ const navItems = computed<NavigationMenuItem[]>(() => [
           :aria-label="messages.nav.locale"
           @click="toggleLocale"
         />
-        <UColorModeButton />
+        <ClientOnly>
+          <UButton
+            :icon="colorMode.value === 'dark' ? 'i-lucide-moon' : 'i-lucide-sun'"
+            color="neutral"
+            variant="ghost"
+            size="sm"
+            :disabled="isTransitioning"
+            :aria-label="colorMode.value === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'"
+            @click="toggleColorModeWithCurtain"
+          />
+          <template #fallback>
+            <span class="inline-block size-8" aria-hidden="true" />
+          </template>
+        </ClientOnly>
       </template>
 
       <template #body>
