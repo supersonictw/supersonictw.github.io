@@ -10,8 +10,11 @@ const { messages } = useSiteLocale()
     aria-hidden="true"
   >
     <span class="w-px h-14 bg-gradient-to-b from-transparent via-primary/35 to-transparent" />
-    <span class="stage-rail-text font-stage text-[11px] tracking-[0.3em] text-muted/80">
+    <span class="hidden dark:inline stage-rail-text font-stage text-[11px] tracking-[0.3em] text-muted/80">
       {{ messages.rail.roseWhisper }}
+    </span>
+    <span class="inline dark:hidden stage-rail-text font-stage text-[11px] tracking-[0.3em] text-muted/80">
+      {{ messages.rail.flandreWhisper }}
     </span>
     <span class="w-px h-14 bg-gradient-to-b from-transparent via-primary/35 to-transparent" />
   </div>

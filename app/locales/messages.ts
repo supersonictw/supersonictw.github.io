@@ -25,9 +25,11 @@ export interface LocaleMessages {
     interests: string
     locale: string
     notFound: string
+    flandreCaption: string
   }
   rail: {
     roseWhisper: string
+    flandreWhisper: string
   }
   hero: {
     headline: string
@@ -184,10 +186,12 @@ export const MESSAGES: Record<SiteLocale, LocaleMessages> = {
       gallery: '月夜見 · 不知火',
       interests: '興趣與喜好',
       locale: '湖之善良魔女',
-      notFound: '躲起來偷偷睡覺 zz'
+      notFound: '躲起來偷偷睡覺 zz',
+      flandreCaption: '綺麗な舞台の出来上がり 私独り其処で踊る'
     },
     rail: {
-      roseWhisper: '湖之善良魔女'
+      roseWhisper: '湖之善良魔女',
+      flandreWhisper: '私独り其処で踊る'
     },
     hero: {
       headline: '一位活躍於網際網路的文字工作者',
@@ -591,10 +595,12 @@ export const MESSAGES: Record<SiteLocale, LocaleMessages> = {
       gallery: 'Tsukuyomi · Shiranui',
       interests: 'Interests & Favorites',
       locale: 'Good Witch of the Lake',
-      notFound: 'Hiding away for a nap zz'
+      notFound: 'Hiding away for a nap zz',
+      flandreCaption: '綺麗な舞台の出来上がり 私独り其処で踊る'
     },
     rail: {
-      roseWhisper: '湖之善良魔女'
+      roseWhisper: '湖之善良魔女',
+      flandreWhisper: '私独り其処で踊る'
     },
     hero: {
       headline: 'The Composer of Internet',

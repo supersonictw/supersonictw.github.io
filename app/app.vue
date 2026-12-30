@@ -142,7 +142,8 @@ const navItems = computed<NavigationMenuItem[]>(() => [
             Shiranui
           </NuxtLink>
           <span class="mx-2 text-dimmed">·</span>
-          <span class="text-xs text-dimmed">{{ messages.rail.roseWhisper }}</span>
+          <span class="hidden dark:inline text-xs text-dimmed">{{ messages.rail.roseWhisper }}</span>
+          <span class="inline dark:hidden text-xs text-dimmed">{{ messages.rail.flandreWhisper }}</span>
         </p>
       </template>
 

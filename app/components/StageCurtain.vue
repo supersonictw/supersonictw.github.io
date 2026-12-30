@@ -55,7 +55,8 @@ const caption = computed(() => {
         class="mt-3 font-stage text-xs sm:text-sm tracking-[0.22em] text-highlighted whitespace-nowrap flex items-center gap-2"
       >
         <span class="text-primary text-[10px]">◇</span>
-        <span>{{ caption }}</span>
+        <span class="hidden dark:inline">{{ caption }}</span>
+        <span class="inline dark:hidden">{{ messages.curtain.flandreCaption }}</span>
         <span class="text-primary text-[10px]">◇</span>
       </p>
     </div>
